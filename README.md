@@ -12,7 +12,7 @@ Pageon reads, edits, scans and signs documents. No account needed, and it works 
 
 ## 📲 Get Pageon
 - Web: https://pageonapp.web.app
-- Android: download `Pageon.apk` from Assets below
+- Android: download `Pageon.apk` from Assets below or https://github.com/theyogeshji/pageon/releases/download/v1.0.0/pageon.apk 
 
 ### Installing the APK
 1. Download `Pageon.apk` on your Android phone.
