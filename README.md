@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/platform-Web%20%7C%20Android-CE1630?style=for-the-badge" alt="Web and Android">
+  <img src="https://img.shields.io/badge/platform-Web%20%7C%20Android-2336C9?style=for-the-badge" alt="Web and Android">
   <img src="https://img.shields.io/badge/version-1.0.0-252529?style=for-the-badge" alt="Version 1.0.0">
   <img src="https://img.shields.io/badge/price-Free-252529?style=for-the-badge" alt="Free to use">
 </p>
@@ -65,7 +65,7 @@ Your documents stay on your device. Sharing anonymous usage counts is optional a
 ## Developer
 Built by **Yogesh**.
 
-[![Instagram](https://img.shields.io/badge/Instagram-@theyogeshji-CE1630?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/theyogeshji/)
+[![Instagram](https://img.shields.io/badge/Instagram-@theyogeshji-2336C9?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/theyogeshji/)
 [![GitHub](https://img.shields.io/badge/GitHub-theyogeshji-252529?style=for-the-badge&logo=github)](https://github.com/theyogeshji)
 
 Found a bug or have an idea? Message me on Instagram or [open an issue](https://github.com/theyogeshji/Pageon/issues).
