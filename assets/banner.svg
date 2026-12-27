@@ -1,24 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" font-family="Segoe UI, Arial, sans-serif">
   <rect width="1200" height="320" rx="28" fill="#161619"/>
-  <text x="80" y="168" font-size="112" font-weight="700" fill="#F2F0F0">Pageon</text>
-  <circle cx="496" cy="158" r="12" fill="#CE1630"/>
-  <text x="84" y="222" font-size="28" fill="#A09CA0">Read. Edit. Scan. Sign. Offline.</text>
+  <!-- Real Pageon icon motif -->
+  <g transform="translate(80, 74) scale(0.335)">
+    <rect width="512" height="512" rx="112" fill="#2336C9"/>
+    <path d="M148 96h150l78 78v242a16 16 0 0 1-16 16H148a16 16 0 0 1-16-16V112a16 16 0 0 1 16-16z" fill="#FFFFFF"/>
+    <path d="M298 96v62a16 16 0 0 0 16 16h62z" fill="#9AD4F2"/>
+    <path d="M172 232h168M172 282h168M172 332h104" stroke="#2336C9" stroke-width="22" stroke-linecap="round" opacity=".28"/>
+    <path d="M232 396l26 26 62-74" fill="none" stroke="#D6313A" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="282" y="168" font-size="110" font-weight="700" fill="#F2F0F0">Pageon</text>
+  <circle cx="690" cy="158" r="12" fill="#D6313A"/>
+  <text x="286" y="220" font-size="28" fill="#A09CA0">Read. Edit. Scan. Sign. Offline.</text>
 
-  <!-- Document card -->
-  <rect x="650" y="54" width="180" height="220" rx="20" fill="#1F1F24" stroke="#34343A" stroke-width="2" transform="rotate(-7 740 164)"/>
-  <rect x="740" y="46" width="210" height="232" rx="22" fill="#252529" stroke="#CE1630" stroke-width="2"/>
-  <rect x="774" y="84" width="76" height="28" rx="8" fill="#CE1630"/>
-  <text x="790" y="104" font-size="16" font-weight="700" fill="#FFFFFF" letter-spacing="1">PDF</text>
-  <rect x="774" y="132" width="142" height="10" rx="5" fill="#F2F0F0" opacity="0.85"/>
-  <rect x="774" y="154" width="118" height="9" rx="4.5" fill="#A09CA0" opacity="0.7"/>
-  <rect x="774" y="175" width="132" height="9" rx="4.5" fill="#A09CA0" opacity="0.55"/>
-  <!-- Signature curve -->
-  <path d="M776 232 C796 208, 814 246, 834 222 C848 206, 862 238, 882 224 L914 224" fill="none" stroke="#CE1630" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-  <!-- Scan frame accent -->
-  <rect x="984" y="102" width="128" height="128" rx="22" fill="#252529" stroke="#34343A" stroke-width="2"/>
-  <path d="M1014 146 V132 A12 12 0 0 1 1026 120 H1040" fill="none" stroke="#CE1630" stroke-width="5" stroke-linecap="round"/>
-  <path d="M1056 120 H1070 A12 12 0 0 1 1082 132 V146" fill="none" stroke="#CE1630" stroke-width="5" stroke-linecap="round"/>
-  <path d="M1082 186 V200 A12 12 0 0 1 1070 212 H1056" fill="none" stroke="#CE1630" stroke-width="5" stroke-linecap="round"/>
-  <path d="M1040 212 H1026 A12 12 0 0 1 1014 200 V186" fill="none" stroke="#CE1630" stroke-width="5" stroke-linecap="round"/>
-  <line x1="1018" y1="166" x2="1078" y2="166" stroke="#F2F0F0" stroke-width="4" stroke-linecap="round" opacity="0.85"/>
+  <!-- Right-side quick badge pills -->
+  <rect x="812" y="92" width="144" height="44" rx="22" fill="#252529" stroke="#2336C9" stroke-width="2"/>
+  <text x="884" y="121" font-size="20" font-weight="600" fill="#F2F0F0" text-anchor="middle">PDF Edit</text>
+  <rect x="972" y="92" width="144" height="44" rx="22" fill="#252529" stroke="#2336C9" stroke-width="2"/>
+  <text x="1044" y="121" font-size="20" font-weight="600" fill="#F2F0F0" text-anchor="middle">OCR</text>
+
+  <rect x="812" y="152" width="144" height="44" rx="22" fill="#252529" stroke="#9AD4F2" stroke-width="2"/>
+  <text x="884" y="181" font-size="20" font-weight="600" fill="#F2F0F0" text-anchor="middle">Scan</text>
+  <rect x="972" y="152" width="144" height="44" rx="22" fill="#252529" stroke="#D6313A" stroke-width="2"/>
+  <text x="1044" y="181" font-size="20" font-weight="600" fill="#F2F0F0" text-anchor="middle">Sign</text>
+
+  <rect x="812" y="212" width="304" height="44" rx="22" fill="#2336C9"/>
+  <text x="964" y="241" font-size="20" font-weight="600" fill="#FFFFFF" text-anchor="middle">Offline · No Account Needed</text>
 </svg>
